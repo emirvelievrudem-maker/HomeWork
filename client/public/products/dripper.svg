@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Керамическая воронка для кофе">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9c7b4"/>
+      <stop offset="1" stop-color="#93a68f"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf5e9"/>
+      <stop offset=".65" stop-color="#e7dcc8"/>
+      <stop offset="1" stop-color="#cbbda5"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#3d4a35" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="675" cy="155" r="220" fill="#d7e0d2" opacity=".4"/>
+  <circle cx="100" cy="780" r="260" fill="#6e846c" opacity=".26"/>
+  <path d="M0 755c141-29 262-3 380 55 104 51 243 45 420-29v119H0Z" fill="#7c927a" opacity=".26"/>
+  <g transform="translate(112 92)" filter="url(#shadow)">
+    <ellipse cx="288" cy="675" rx="220" ry="34" fill="#4a5e47" opacity=".18"/>
+    <path d="M116 244h344L402 568c-14 45-46 66-86 66s-72-21-86-66Z" fill="url(#ceramic)"/>
+    <ellipse cx="288" cy="244" rx="172" ry="54" fill="#f8f2e5"/>
+    <ellipse cx="288" cy="244" rx="146" ry="40" fill="#3d4a35"/>
+    <ellipse cx="288" cy="251" rx="122" ry="30" fill="#283329"/>
+    <path d="M175 310h226" stroke="#c9bca6" stroke-width="2" opacity=".7"/>
+    <path d="M201 360h174M225 410h126M247 460h82" stroke="#c9bca6" stroke-width="2" opacity=".55"/>
+    <path d="M160 280l26 178c8 48 42 78 88 87" fill="none" stroke="#ffffff" stroke-width="8" opacity=".4" stroke-linecap="round"/>
+    <path d="M405 292l40-7c52-8 73 18 66 56-7 36-43 53-93 39" fill="url(#ceramic)" stroke="#d3c5ae" stroke-width="2"/>
+    <path d="M409 319c31-4 53 1 61 18 7 17-5 31-37 35" fill="#bcaa8d" opacity=".28"/>
+    <ellipse cx="318" cy="644" rx="28" ry="12" fill="#3d4a35" opacity=".35"/>
+    <path d="M116 244c0 30 77 54 172 54s172-24 172-54" fill="none" stroke="#d6c9b3" stroke-width="2"/>
+  </g>
+  <g transform="translate(600 545)" filter="url(#shadow)">
+    <rect x="0" y="0" width="104" height="184" rx="50" fill="#d46b3e"/>
+    <rect x="18" y="22" width="68" height="132" rx="34" fill="#e48a5e"/>
+    <text x="52" y="96" fill="#f9eadf" font-family="Georgia, serif" font-size="17" font-style="italic" text-anchor="middle" transform="rotate(-90 52 96)">ZERNO</text>
+  </g>
+  <g fill="#5c4530">
+    <ellipse cx="674" cy="286" rx="22" ry="33" transform="rotate(26 674 286)"/>
+    <path d="M685 261c-11 18-13 36-3 54" fill="none" stroke="#d7e0d2" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="110" cy="520" rx="20" ry="30" transform="rotate(-22 110 520)"/>
+    <path d="M99 496c10 17 11 33 3 50" fill="none" stroke="#d7e0d2" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="84" y="820" fill="#445a42" font-family="Georgia, serif" font-size="20" font-style="italic">handmade ceramic · 02</text>
+</svg>

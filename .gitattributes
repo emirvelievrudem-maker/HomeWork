@@ -1,0 +1,12 @@
+* text=auto
+
+# Скрипты и Docker-файлы должны иметь LF, в том числе на Windows
+Dockerfile text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.css text eol=lf
+*.md text eol=lf

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Кофе Бразилия Серрадо">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7c66e"/>
+      <stop offset="1" stop-color="#c89d3f"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f3828"/>
+      <stop offset="1" stop-color="#2e1f17"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#5a451e" flood-opacity=".3"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="710" cy="780" r="280" fill="#e9d188" opacity=".32"/>
+  <circle cx="110" cy="120" r="230" fill="#f3dfa5" opacity=".34"/>
+  <path d="M0 780c138-40 256-22 370 45 96 57 228 54 430-40v115H0Z" fill="#b38934" opacity=".28"/>
+  <g transform="translate(165 92)" filter="url(#shadow)">
+    <rect x="83" y="-26" width="304" height="44" rx="10" fill="#3b2a20"/>
+    <path d="M90 0h290v36H90z" fill="#20150f" opacity=".45"/>
+    <rect x="48" y="0" width="374" height="700" rx="44" fill="url(#bag)"/>
+    <path d="M48 56c105 38 269 38 374 0v28c-104 40-269 40-374 0Z" fill="#160e0a" opacity=".27"/>
+    <rect x="92" y="120" width="286" height="386" rx="8" fill="#efdfbd"/>
+    <circle cx="235" cy="171" r="23" fill="#d8a42f"/>
+    <path d="M235 149c7 13 7 30 0 43M235 149c-7 13-7 30 0 43" fill="none" stroke="#4b3217" stroke-width="2"/>
+    <text x="235" y="238" fill="#3c2a1e" font-family="Georgia, serif" font-size="51" font-weight="700" text-anchor="middle">БРАЗИЛИЯ</text>
+    <text x="235" y="281" fill="#b27c1b" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="8">CERRADO</text>
+    <path d="M138 310h194" stroke="#c9b99e" stroke-width="1"/>
+    <text x="235" y="350" fill="#6d5a44" font-family="Georgia, serif" font-size="18" font-style="italic" text-anchor="middle">шоколад · фундук · карамель</text>
+    <text x="235" y="402" fill="#3c2a1e" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="4">NATURAL</text>
+    <text x="235" y="431" fill="#82725b" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" letter-spacing="2">SPECIALTY COFFEE · 250 G</text>
+    <path d="M106 470h258" stroke="#c9b99e" stroke-width="1"/>
+    <g fill="#d8a42f">
+      <circle cx="138" cy="585" r="5"/><circle cx="176" cy="585" r="5"/><circle cx="214" cy="585" r="5"/>
+      <circle cx="252" cy="585" r="5"/><circle cx="290" cy="585" r="5"/><circle cx="328" cy="585" r="5"/>
+    </g>
+    <text x="235" y="636" fill="#cbb794" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" letter-spacing="4">ZERNO COFFEE ATELIER</text>
+  </g>
+  <g fill="#7a571c">
+    <ellipse cx="98" cy="505" rx="24" ry="36" transform="rotate(-30 98 505)"/>
+    <path d="M85 478c12 19 14 39 4 59" fill="none" stroke="#f2dfac" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="694" cy="286" rx="23" ry="34" transform="rotate(24 694 286)"/>
+    <path d="M705 260c-11 18-13 37-4 56" fill="none" stroke="#f2dfac" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="88" y="820" fill="#77561e" font-family="Georgia, serif" font-size="20" font-style="italic">natural · Brazil</text>
+</svg>
